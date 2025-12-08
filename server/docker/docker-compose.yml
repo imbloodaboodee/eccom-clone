@@ -1,0 +1,58 @@
+version: "3.9"
+
+services:
+  agent-root:
+    build: ../agent-root
+    container_name: agent-root
+    ports:
+      - "8081:8081"
+    environment:
+      - SPRING_PROFILES_ACTIVE=docker
+    networks:
+      - micro-net
+
+  auth-service:
+    build: ../auth-service
+    container_name: auth-service
+    depends_on:
+      - agent-root
+    ports:
+      - "8082:8082"
+    environment:
+      - SPRING_PROFILES_ACTIVE=docker
+      - AGENT_URL=http://agent-root:8081
+    networks:
+      - micro-net
+
+  user-service:
+    build: ../user-service
+    container_name: user-service
+    depends_on:
+      - agent-root
+      - auth-service
+    ports:
+      - "8083:8083"
+    environment:
+      - SPRING_PROFILES_ACTIVE=docker
+      - AUTH_URL=http://auth-service:8082
+    networks:
+      - micro-net
+
+  api-gateway:
+    build: ../api-gateway
+    container_name: api-gateway
+    depends_on:
+      - user-service
+      - auth-service
+    ports:
+      - "8080:8080"
+    environment:
+      - SPRING_PROFILES_ACTIVE=docker
+      - AUTH_SERVICE=http://auth-service:8082
+      - USER_SERVICE=http://user-service:8083
+    networks:
+      - micro-net
+
+networks:
+  micro-net:
+    driver: bridge
