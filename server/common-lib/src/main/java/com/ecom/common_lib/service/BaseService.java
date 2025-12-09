@@ -13,11 +13,11 @@ public abstract class BaseService {
     protected final Logger log = LoggerFactory.getLogger(getClass());
 
     /**
-     * Tạo phản hồi thành công chỉ với dữ liệu.
-     * Mặc định message sẽ null hoặc xử lý bên trong ApiResponse.
+     * Tao phan hoi thanh cong chi voi du lieu.
+     * Mac dinh message se null hoac xu ly ben trong ApiResponse.
      *
-     * @param data Dữ liệu trả về (Generic T)
-     * @param <T>  Kiểu dữ liệu
+     * @param data Du lieu tra ve (Generic T)
+     * @param <T>  Kieu du lieu
      * @return ApiResponse object
      */
     protected <T> ApiResponse<T> buildSuccessResponse(T data) {
@@ -25,11 +25,11 @@ public abstract class BaseService {
     }
 
     /**
-     * Tạo phản hồi thành công với dữ liệu và thông báo tùy chỉnh.
+     * Tao phan hoi thanh cong voi du lieu va thong bao tuy chinh.
      *
-     * @param data    Dữ liệu trả về
-     * @param message Thông báo thành công (ví dụ: "Create product successfully")
-     * @param <T>     Kiểu dữ liệu
+     * @param data    Du lieu tra ve
+     * @param message Thong bao thanh cong (vi du: "Create product successfully")
+     * @param <T>     Kieu du lieu
      * @return ApiResponse object
      */
     protected <T> ApiResponse<T> buildSuccessResponse(T data, String message) {
@@ -37,12 +37,12 @@ public abstract class BaseService {
     }
 
     /**
-     * Tạo phản hồi lỗi với thông báo và mã lỗi.
-     * Thường dùng khi validate logic nghiệp vụ thất bại (nhưng không ném Exception).
+     * Tao phan hoi loi voi thong bao va ma loi.
+     * Thuong dung khi validate logic nghiep vu that bai (nhung khong nem Exception).
      *
-     * @param message Thông báo lỗi
-     * @param code    Mã lỗi (ví dụ: "ERR_001", "400")
-     * @param <T>     Kiểu dữ liệu (thường là null trong trường hợp lỗi)
+     * @param message Thong bao loi
+     * @param code    Ma loi (vi du: "ERR_001", "400")
+     * @param <T>     Kieu du lieu (thuong la null trong truong hop loi)
      * @return ApiResponse object
      */
     protected <T> ApiResponse<T> buildErrorResponse(String message, String code) {
@@ -51,9 +51,9 @@ public abstract class BaseService {
     }
 
     /**
-     * Tạo phản hồi lỗi chỉ với thông báo.
+     * Tao phan hoi loi chi voi thong bao.
      *
-     * @param message Thông báo lỗi
+     * @param message Thong bao loi
      * @param <T>     Kiểu dữ liệu
      * @return ApiResponse object
      */
@@ -63,12 +63,12 @@ public abstract class BaseService {
     }
 
     /**
-     * Tạo phản hồi lỗi kèm theo dữ liệu (nếu cần trả về dữ liệu lỗi chi tiết).
-     * Ví dụ: Trả về danh sách các trường bị invalid.
+     * Tao phan hoi loi kem theo du lieu (neu can tra ve du lieu loi chi tiet).
+     * Vi du: Tra ve danh sach cac truong bi invalid.
      *
-     * @param message Thông báo lỗi
-     * @param data    Dữ liệu lỗi chi tiết
-     * @param code    Mã lỗi
+     * @param message Thong bao loi
+     * @param data    Du lieu loi chi tiet
+     * @param code    Ma loi
      * @param <T>     Kiểu dữ liệu
      * @return ApiResponse object
      */
