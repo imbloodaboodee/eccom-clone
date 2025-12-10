@@ -1,9 +1,9 @@
 version: "3.9"
 
 services:
-  agent-root:
-    build: ../agent-root
-    container_name: agent-root
+  parent-root:
+    build: ../parent-root
+    container_name: parent-root
     ports:
       - "8081:8081"
     environment:
@@ -15,12 +15,12 @@ services:
     build: ../auth-service
     container_name: auth-service
     depends_on:
-      - agent-root
+      - parent-root
     ports:
       - "8082:8082"
     environment:
       - SPRING_PROFILES_ACTIVE=docker
-      - AGENT_URL=http://agent-root:8081
+      - AGENT_URL=http://parent-root:8081
     networks:
       - micro-net
 
@@ -28,7 +28,7 @@ services:
     build: ../user-service
     container_name: user-service
     depends_on:
-      - agent-root
+      - parent-root
       - auth-service
     ports:
       - "8083:8083"

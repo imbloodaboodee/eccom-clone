@@ -14,11 +14,11 @@
     </parent>
 
     <groupId>com.ecom</groupId>
-    <artifactId>agent-root</artifactId>
+    <artifactId>parent-root</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <packaging>pom</packaging>
 
-    <name>agent-root</name>
+    <name>parent-root</name>
     <description>Version management root</description>
 
     <modules>
