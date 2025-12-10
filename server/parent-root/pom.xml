@@ -14,14 +14,25 @@
     </parent>
 
     <groupId>com.ecom</groupId>
-    <artifactId>agent-root</artifactId>
+    <artifactId>parent-root</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <packaging>pom</packaging>
 
-    <name>agent-root</name>
+    <name>parent-root</name>
     <description>Version management root</description>
 
+    <modules>
+        <module>../common-lib</module>
+        <module>../api-gateway</module>
+        <module>../auth-service</module>
+        <module>../user-service</module>
+    </modules>
+
     <properties>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.target>17</maven.compiler.target>
+
         <java.version>17</java.version>
 
         <!-- version tự custom cho toàn hệ thống -->
@@ -30,6 +41,11 @@
         <lombok-mapstruct-binding.version>0.2.0</lombok-mapstruct-binding.version>
         <lombok.version>1.18.32</lombok.version>
         <slf4j.version>2.0.17</slf4j.version>
+        <springdoc-openapi-starter-webmvc-ui.version>2.8.14</springdoc-openapi-starter-webmvc-ui.version>
+        <jwt-api.version>0.11.5</jwt-api.version>
+        <jwt-impl.version>0.11.5</jwt-impl.version>
+        <jwt-jackson.version>0.11.5</jwt-jackson.version>
+        <kafka.version>3.3.1</kafka.version>
     </properties>
 
     <!-- Tất cả version quan trọng gom ở đây -->
@@ -77,6 +93,36 @@
                 <groupId>org.slf4j</groupId>
                 <artifactId>slf4j-api</artifactId>
                 <version>${slf4j.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>org.springdoc</groupId>
+                <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
+                <version>${springdoc-openapi-starter-webmvc-ui.version}</version>
+            </dependency>
+
+            <!--Jwt dependencies -->
+            <dependency>
+                <groupId>io.jsonwebtoken</groupId>
+                <artifactId>jjwt-api</artifactId>
+                <version>${jwt-api.version}</version> <!-- Use the latest stable version -->
+            </dependency>
+            <dependency>
+                <groupId>io.jsonwebtoken</groupId>
+                <artifactId>jjwt-impl</artifactId>
+                <version>${jwt-impl.version}</version> <!-- Use the latest stable version -->
+                <scope>runtime</scope>
+            </dependency>
+            <dependency>
+                <groupId>io.jsonwebtoken</groupId>
+                <artifactId>jjwt-jackson</artifactId>
+                <version>${jwt-jackson.version}</version> <!-- Use the latest stable version -->
+                <scope>runtime</scope>
+            </dependency>
+            <dependency>
+                <groupId>org.springframework.kafka</groupId>
+                <artifactId>spring-kafka</artifactId>
+                <version>${kafka.version}</version>
             </dependency>
 
         </dependencies>

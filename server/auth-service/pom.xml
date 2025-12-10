@@ -4,9 +4,9 @@
 	<modelVersion>4.0.0</modelVersion>
     <parent>
         <groupId>com.ecom</groupId>
-        <artifactId>agent-root</artifactId>
+        <artifactId>parent-root</artifactId>
         <version>0.0.1-SNAPSHOT</version>
-        <relativePath>../agent-root/pom.xml</relativePath>
+        <relativePath>../parent-root/pom.xml</relativePath>
     </parent>
 	<groupId>com.ecom</groupId>
 	<artifactId>auth-service</artifactId>
