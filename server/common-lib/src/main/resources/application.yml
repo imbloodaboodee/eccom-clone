@@ -1,0 +1,21 @@
+# Default configuration for service URLs
+ecom:
+  services:
+    # Default URL when service is not found in mapping
+    default-url: http://localhost:8080
+    # Service URL mappings
+    URLs:
+      auth-service: http://localhost:8082
+      user-service: http://localhost:8083
+      api-gateway: http://localhost:8084
+
+# Kích hoạt config trong common-lib
+
+# Cấu hình kết nối (Spring Boot tự hiểu)
+spring:
+  data:
+    redis:
+      host: 10.0.0.5
+      port: 6379
+      # password: xxx
+      # Nếu sau này đổi sang Cluster, chỉ cần sửa đoạn này, không cần sửa code Java

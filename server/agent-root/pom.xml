@@ -45,6 +45,7 @@
         <jwt-api.version>0.11.5</jwt-api.version>
         <jwt-impl.version>0.11.5</jwt-impl.version>
         <jwt-jackson.version>0.11.5</jwt-jackson.version>
+        <kafka.version>3.3.1</kafka.version>
     </properties>
 
     <!-- Tất cả version quan trọng gom ở đây -->
@@ -117,6 +118,11 @@
                 <artifactId>jjwt-jackson</artifactId>
                 <version>${jwt-jackson.version}</version> <!-- Use the latest stable version -->
                 <scope>runtime</scope>
+            </dependency>
+            <dependency>
+                <groupId>org.springframework.kafka</groupId>
+                <artifactId>spring-kafka</artifactId>
+                <version>${kafka.version}</version>
             </dependency>
 
         </dependencies>
