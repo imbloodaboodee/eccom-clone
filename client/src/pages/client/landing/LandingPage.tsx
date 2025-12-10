@@ -1,5 +1,12 @@
+import Banner from "./components/Banner";
+
 const LandingPage = () => {
-  return <div className="">Save up to 20% on all Toys & Accessories with “FLAT26OFF” code</div>;
+  return (
+    <div className="">
+      <Banner />
+
+    </div>
+  );
 };
 
 export default LandingPage;

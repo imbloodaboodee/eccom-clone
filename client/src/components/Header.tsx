@@ -6,11 +6,14 @@ import HelpIcon from "@icons/HelpIcon";
 import { Link } from "react-router-dom";
 import CartIcon from "@icons/CartIcon";
 import NavigationBar from "./NavigationBar";
+import { useScrollDirection } from "@hooks/useScrollDirection";
 
 const Header = () => {
+    const scrollDirection = useScrollDirection();
+
   return (
-    <div className="fixed top-0 w-full left-0">
-      <div className="bg-gray-bg">
+    <div className="sticky top-0 w-full left-0 z-10">
+      <div className={`bg-gray-bg ${scrollDirection == "down" ? "hidden" : ""}`}>
         <div className="py-3.5 px-5 flex justify-between max-w-7xl mx-auto">
           <p className="text-sm">
             Save up to 20% on all Toys & Accessories with “FLAT26OFF” code
@@ -28,7 +31,7 @@ const Header = () => {
           </div>
         </div>
       </div>
-      <div className="bg-white">
+      <div className={`bg-white ${scrollDirection == "down" ? "hidden" : ""}`}>
         <div className="flex justify-between px-7 max-w-7xl mx-auto">
           <div className="flex gap-12 py-7 items-center">
             <FresholicIcon />

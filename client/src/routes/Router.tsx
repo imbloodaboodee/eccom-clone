@@ -12,6 +12,7 @@ const Routers: React.FC = () => {
 
           return (
             <Route
+              key={router.name}
               path={router.path}
               element={
                 <Layout>
@@ -22,7 +23,9 @@ const Routers: React.FC = () => {
           );
         }
 
-        return <Route path={router.path} element={<Element />} />;
+        return (
+          <Route key={router.name} path={router.path} element={<Element />} />
+        );
       })}
     </Routes>
   );
