@@ -1,10 +1,11 @@
 import Header from "@components/Header";
 import type { LayoutProps } from "@type/common";
-const HomeLayout: React.FC<LayoutProps> = ({ children: Children }) => {
+
+const HomeLayout: React.FC<LayoutProps> = ({ children }) => {
   return (
     <>
       <Header />
-      <Children />
+      {children}
     </>
   );
 };

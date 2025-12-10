@@ -30,6 +30,7 @@
       "@assets/*": ["src/assets/*"],
       "@components/*": ["src/components/*"],
       "@type/*": ["src/type/*"],
+      "@icons/*": ["src/icons/*"]
     }
   },
   "include": ["src"]

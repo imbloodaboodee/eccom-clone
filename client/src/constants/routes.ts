@@ -1,5 +1,6 @@
 import LandingPage from "@pages/client/landing/LandingPage";
 import { RoleEnum, type RouterType } from "../type/common";
+import HomeLayout from "@components/layouts/HomeLayout";
 
 export const rootPath = {
   home: {
@@ -12,5 +13,6 @@ export const routers: RouterType[]=[
       path: rootPath.home.index,
       name: "Home",
       element: LandingPage,
+      layout: HomeLayout,
     }
 ]

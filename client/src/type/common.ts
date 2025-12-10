@@ -6,7 +6,7 @@ export interface RouterType {
   path: string;
   name: string;
   element: React.ComponentType;
-  layout?: React.ComponentType<{ children: React.ReactNode }>;
+  layout?: React.ComponentType<{ children: React.ReactNode  }>;
 }
 export enum RoleEnum {
   ADMIN = "ADMIN",
@@ -15,6 +15,9 @@ export enum RoleEnum {
 }
 
 export interface LayoutProps {
-  children: React.ComponentType;
+  children: React.ReactNode;
 }
 
+export interface IconProps {
+  color?: string
+}

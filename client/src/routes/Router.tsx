@@ -5,20 +5,24 @@ const Routers: React.FC = () => {
   return (
     <Routes>
       {routers.map((router) => {
+        const Element = router.element;
+
         if (router.layout) {
+          const Layout = router.layout;
+
           return (
             <Route
               path={router.path}
               element={
-                <router.layout>
-                  <router.element />
-                </router.layout>
+                <Layout>
+                  <Element />
+                </Layout>
               }
             />
           );
         }
 
-        return <Route path={router.path} element={<router.element />} />;
+        return <Route path={router.path} element={<Element />} />;
       })}
     </Routes>
   );
