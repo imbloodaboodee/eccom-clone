@@ -31,8 +31,8 @@
       "@components/*": ["src/components/*"],
       "@type/*": ["src/type/*"],
       "@icons/*": ["src/icons/*"],
-      "@hooks/*": ["src/hooks/*"]
-
+      "@hooks/*": ["src/hooks/*"],
+      "@utils/*": ["src/utils/*"]
     }
   },
   "include": ["src"]

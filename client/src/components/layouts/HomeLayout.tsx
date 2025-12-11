@@ -4,7 +4,7 @@ import type { LayoutProps } from "@type/common";
 
 const HomeLayout: React.FC<LayoutProps> = ({ children }) => {
   return (
-    <div className="min-h-screen flex flex-col">
+    <div className="min-h-screen flex flex-col bg-white">
       <Header />
       <main className="">{children}</main>
       <Footer />
