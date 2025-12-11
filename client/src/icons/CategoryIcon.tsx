@@ -11,9 +11,9 @@ const CategoryIcon = () => {
       <path
         d="M2 12H10M2 8H14M2 16H14"
         stroke="black"
-        stroke-width="2"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
       />
     </svg>
   );

@@ -48,6 +48,10 @@
   --color-secondary-200: #199588;
   --color-primary-100: #00ab55;
   --color-primary-200: #01895c;
+  --color-light-orange: #f6f2ee;
+  --color-light-red: #f4ecf6;
+  --color-light-green: #ecf3eb;
+  --color-light-blue: #e8f1f5;
 }
 
 :root {
