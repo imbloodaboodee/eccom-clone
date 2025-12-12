@@ -46,18 +46,21 @@ export const bannerMock: IBanner[] = [
     imageLink: "https://picsum.photos/200/300",
     smallText: "Get Flat 25% Discount!",
     mainText: "100% Natural & Organic Potato Chips",
+    buttonText: "Buy it Now",
   },
   {
     id: 2,
     imageLink: "https://picsum.photos/200/300",
     smallText: "Get Flat 30% Discount!",
     mainText: "100% Natural & Organic Potato Chips",
+    buttonText: "Buy it Now",
   },
   {
     id: 3,
     imageLink: "https://picsum.photos/200/300",
     smallText: "Get Flat 35% Discount!",
     mainText: "100% Natural & Organic Potato Chips",
+    buttonText: "Buy it Now",
   },
 ];
 

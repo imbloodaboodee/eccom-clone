@@ -12,7 +12,7 @@ const SubBannerItem: React.FC<SubBannerItemProps> = () => {
           <p className="text-base max-w-md">{banner.smallText}</p>
           <p className="font-bold text-5xl max-w-md">{banner.mainText}</p>
           <button className="py-3 rounded-full bg-primary-100 text-white px-8 w-fit">
-            Buy it Now
+            {banner.buttonText}
           </button>
         </div>
       </div>
