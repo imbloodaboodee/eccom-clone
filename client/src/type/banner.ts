@@ -3,4 +3,5 @@ export interface IBanner {
     imageLink: string
     smallText: string
     mainText: string
+    buttonText?: string
 }
