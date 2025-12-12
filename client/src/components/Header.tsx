@@ -9,11 +9,13 @@ import NavigationBar from "./NavigationBar";
 import { useScrollDirection } from "@hooks/useScrollDirection";
 
 const Header = () => {
-    const scrollDirection = useScrollDirection();
+  const scrollDirection = useScrollDirection();
 
   return (
-    <div className="sticky top-0 w-full left-0 z-10">
-      <div className={`bg-gray-bg ${scrollDirection == "down" ? "hidden" : ""}`}>
+    <div className="sticky top-0 w-full left-0 z-100">
+      <div
+        className={`bg-gray-bg ${scrollDirection == "down" ? "hidden" : ""}`}
+      >
         <div className="py-3.5 px-5 flex justify-between max-w-7xl mx-auto">
           <p className="text-sm">
             Save up to 20% on all Toys & Accessories with “FLAT26OFF” code
