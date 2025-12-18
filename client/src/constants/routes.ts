@@ -7,12 +7,12 @@ export const rootPath = {
     index: "/",
   },
 };
-export const routers: RouterType[]=[
-    {  
-      role: RoleEnum.ADMIN,
-      path: rootPath.home.index,
-      name: "Home",
-      element: LandingPage,
-      layout: HomeLayout,
-    }
-]
+export const routers: RouterType[] = [
+  {
+    role: RoleEnum.ADMIN,
+    path: rootPath.home.index,
+    name: "Home",
+    element: LandingPage,
+    layout: HomeLayout,
+  },
+];

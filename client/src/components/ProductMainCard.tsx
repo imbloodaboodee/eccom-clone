@@ -34,16 +34,16 @@ const ProductMainCard: React.FC<ProductMainCardProps> = ({ product }) => {
           (timeLeft?.minutes ?? 0) > 0 ||
           (timeLeft?.seconds ?? 0) > 0) && (
           <div className="flex w-full justify-center items-center gap-2 absolute top-56 -translate-y-full pb-4">
-            <p className="min-w-6 flex justify-center items-center p-1.5 font-bold text-danger-200 text-xs rounded-md bg-light-red-bg border border-light-red-100">
+            <p className="min-w-7.5 flex justify-center items-center p-1.5 font-bold text-danger-200 text-xs rounded-md bg-light-red-bg border border-light-red-100">
               {timeLeft?.days}
             </p>
-            <p className="min-w-6 flex justify-center items-center p-1.5 font-bold text-danger-200 text-xs rounded-md bg-light-red-bg border border-light-red-100">
+            <p className="min-w-7.5 flex justify-center items-center p-1.5 font-bold text-danger-200 text-xs rounded-md bg-light-red-bg border border-light-red-100">
               {timeLeft?.hours}
             </p>
-            <p className="min-w-6 flex justify-center items-center p-1.5 font-bold text-danger-200 text-xs rounded-md bg-light-red-bg border border-light-red-100">
+            <p className="min-w-7.5 flex justify-center items-center p-1.5 font-bold text-danger-200 text-xs rounded-md bg-light-red-bg border border-light-red-100">
               {timeLeft?.minutes}
             </p>
-            <p className="min-w-6 flex justify-center items-center p-1.5 font-bold text-danger-200 text-xs rounded-md bg-light-red-bg border border-light-red-100">
+            <p className="min-w-7.5 flex justify-center items-center p-1.5 font-bold text-danger-200 text-xs rounded-md bg-light-red-bg border border-light-red-100">
               {timeLeft?.seconds}
             </p>
           </div>
