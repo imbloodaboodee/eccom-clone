@@ -5,8 +5,8 @@ const Recommend = () => {
   return (
     <div className="flex flex-col justify-center items-center gap-6 px-8">
       <p className="text-2xl font-bold">Don't Miss Our Products</p>
-      <div className="grid grid-cols-3 gap-5 max-w-full">
-        {saleProductMock.slice(0, 5).map((product, index) => {
+      <div className="grid grid-cols-3 gap-5 max-w-full w-7xl">
+        {saleProductMock.slice(0, 9).map((product, index) => {
           return <SimpleProductCard product={product} key={index} />;
         })}
       </div>
