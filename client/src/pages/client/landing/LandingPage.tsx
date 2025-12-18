@@ -3,6 +3,8 @@ import Banner from "./components/Banner";
 import CategoryCardRow from "./components/CategoryCardRow";
 import ShopByCategory from "./components/ShopByCategory";
 import BestSeller from "./components/BestSeller";
+import Recommend from "./components/Recommend";
+import NewsRow from "./components/NewsRow";
 
 const LandingPage = () => {
   return (
@@ -11,6 +13,8 @@ const LandingPage = () => {
       <CategoryCardRow categories={categoryMock} />
       <ShopByCategory />
       <BestSeller />
+      <Recommend />
+      <NewsRow />
     </div>
   );
 };

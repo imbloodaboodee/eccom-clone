@@ -1,6 +1,7 @@
 import { CategoryImg, ProductImage } from "@assets/index";
 import type { IBanner } from "@type/banner";
 import type { ICategory } from "@type/category";
+import type { INews } from "@type/news";
 import type { IProduct } from "@type/product";
 
 export const categoryMock: ICategory[] = [
@@ -46,18 +47,21 @@ export const bannerMock: IBanner[] = [
     imageLink: "https://picsum.photos/200/300",
     smallText: "Get Flat 25% Discount!",
     mainText: "100% Natural & Organic Potato Chips",
+    buttonText: "Buy it Now",
   },
   {
     id: 2,
     imageLink: "https://picsum.photos/200/300",
     smallText: "Get Flat 30% Discount!",
     mainText: "100% Natural & Organic Potato Chips",
+    buttonText: "Buy it Now",
   },
   {
     id: 3,
     imageLink: "https://picsum.photos/200/300",
     smallText: "Get Flat 35% Discount!",
     mainText: "100% Natural & Organic Potato Chips",
+    buttonText: "Buy it Now",
   },
 ];
 
@@ -155,5 +159,30 @@ export const saleProductMock: IProduct[] = [
     stock: 1,
     salePercent: 10,
     saleUntil: new Date("2026-12-11T07:34:08.057Z"),
+  },
+];
+
+export const newsMock: INews[] = [
+  {
+    id: 1,
+    title: "9 Content Marketing Trends and Ideas to Increase Traffic",
+    author: "Huy Tran Quang",
+    image: "https://picsum.photos/200/300",
+    datePublish: new Date(),
+  },
+  {
+    id: 2,
+    title: "9 Content Marketing Trends and Ideas to Increase Traffic",
+    author: "Huy Tran Quang",
+    image: "https://picsum.photos/200/300",
+
+    datePublish: new Date(),
+  },
+  {
+    id: 3,
+    title: "9 Content Marketing Trends and Ideas to Increase Traffic",
+    author: "Huy Tran Quang",
+    image: "https://picsum.photos/200/300",
+    datePublish: new Date(),
   },
 ];
